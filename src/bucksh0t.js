@@ -75,8 +75,6 @@ const startTab = async (tab, js) => {
 		}
     ).catch(err => false);
     console.log(response)*/
-    
-    
 
     await new Promise((res) => {});
 }
@@ -84,7 +82,7 @@ const startTab = async (tab, js) => {
 
 const start = async () => {
     console.log(`${config.tabs.length} Telegram Account Started!`);
-    let requestGet = await axios.get("https://www.inelity.com/telegram-web-app.js").catch(err => false);
+    let requestGet = await axios.get("https://www.hamsterkombat.io/js/telegram-web-app.js").catch(err => false);
     if(!requestGet || !requestGet.data) return console.log("Custom JS Not Found!");
 
     for (var tab of config.tabs) {
